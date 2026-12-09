@@ -2,13 +2,14 @@
 #include <stdlib.h>
 #define FALSE 0
 #define TRUE 1
+
 typedef struct No{
     int Valor;
     struct No *esq, *dir;
 }No;
 
 typedef struct Tree{
-    struct No *raiz;
+     No *raiz;
 }Tree;
 
 No *newNo(int valor){

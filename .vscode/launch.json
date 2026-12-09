@@ -8,8 +8,8 @@
       "args": [],
       "stopAtEntry": false,
       "externalConsole": true,
-      "cwd": "c:/Users/Romao/Desktop/Unicmap/si201-estruturas-dados-estudos/Exemplos",
-      "program": "c:/Users/Romao/Desktop/Unicmap/si201-estruturas-dados-estudos/Exemplos/build/Debug/outDebug",
+      "cwd": "c:/Users/romao/OneDrive/Desktop/Unicamp/si201-estruturas-dados-estudos/Exs de Filas",
+      "program": "c:/Users/romao/OneDrive/Desktop/Unicamp/si201-estruturas-dados-estudos/Exs de Filas/build/Debug/outDebug",
       "MIMode": "gdb",
       "miDebuggerPath": "gdb",
       "setupCommands": [
